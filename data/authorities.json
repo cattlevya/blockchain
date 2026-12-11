@@ -1,0 +1,46 @@
+[
+  {
+    "id": "PY-01",
+    "code": "PY",
+    "name": "Unit Penyidik Siber",
+    "role": "First Responder & Akuisisi Bukti",
+    "badgeColor": "#3B57E8",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEDW1vJe1GqEWSGHpMARItChAOrNAh\n74PNIGy6Sa7i63ngu9zoskT4QGv0cUaa4f1erkTKmFEMkU2h/2/fKYvzgQ==\n-----END PUBLIC KEY-----\n",
+    "privateKeyPem": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgaSAoteefxE8DftRk\nWNt/cdHegLjYUgjX0YSkIx0bPa2hRANCAAQNbW8l7UaoRZIYekwBEi0KEA6s0CHv\ng80gbLpJruLreeC73OiyRPhAa/RxRprh/V6uRMqYUQyRTaH/b98pi/OB\n-----END PRIVATE KEY-----\n",
+    "fingerprint": "a2874d0e:988f21e8:bd453ef1:ac57e9fd",
+    "createdAt": "2026-12-08T05:32:12.509Z"
+  },
+  {
+    "id": "AF-02",
+    "code": "AF",
+    "name": "Lab Forensik Digital",
+    "role": "Analis Ekstraksi & Validasi Bitstream",
+    "badgeColor": "#CCF352",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEauZ2eYwADnvQEx+HKYuy2VKEuxBf\nKO5awNwLnylSqhnJMlNvJxaeE2Luz9uB6i1yA72FoWpMpt1tejajkCGrRA==\n-----END PUBLIC KEY-----\n",
+    "privateKeyPem": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgYD6CmeyVYbxBKuCy\noKLX8gSF92PtmjpQmBtVpd6x94KhRANCAARq5nZ5jAAOe9ATH4cpi7LZUoS7EF8o\n7lrA3AufKVKqGckyU28nFp4TYu7P24HqLXIDvYWhakym3W16NqOQIatE\n-----END PRIVATE KEY-----\n",
+    "fingerprint": "8dadaee1:0a3a919b:e9cbce20:56a6ae68",
+    "createdAt": "2026-12-08T05:32:17.509Z"
+  },
+  {
+    "id": "JP-03",
+    "code": "JP",
+    "name": "Jaksa Penuntut Umum",
+    "role": "Pemegang Rantai Penuntutan",
+    "badgeColor": "#D97706",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEougu1cc0h9f4d4o90uaWv8Wv0sDY\nTKloeV3en0if0xEP8o4MVf5ESUrkPKEun4ZDfavpqQ0RUdCbilH1KyJ34w==\n-----END PUBLIC KEY-----\n",
+    "privateKeyPem": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg3ykFVLK+96GlvjEa\nDlA0Va6sQqWNB2XzsAZbclMkwSGhRANCAASi6C7VxzSH1/h3ij3S5pa/xa/SwNhM\nqWh5Xd6fSJ/TEQ/yjgxV/kRJSuQ8oS6fhkN9q+mpDRFR0JuKUfUrInfj\n-----END PRIVATE KEY-----\n",
+    "fingerprint": "96d82ce4:7ae96293:df3aa664:8ca05651",
+    "createdAt": "2026-12-08T05:32:22.509Z"
+  },
+  {
+    "id": "AU-04",
+    "code": "AU",
+    "name": "Auditor Independen",
+    "role": "Verifikator Kriptografis & Sidang",
+    "badgeColor": "#15803D",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEmZeqtcRZ8hXdX3/nUdnxHaU/zIfZ\n87Qzon8I5I9oO0hO1PpgUhf4ppHYvTmVO5d/QKHguFku+A+y18xdoVTZiQ==\n-----END PUBLIC KEY-----\n",
+    "privateKeyPem": "-----BEGIN PRIVATE KEY-----\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgalKIZDxB5YZCEHtd\nHP4ljpJmQSGO8kenyvcQV2qOQ9GhRANCAASZl6q1xFnyFd1ff+dR2fEdpT/Mh9nz\ntDOifwjkj2g7SE7U+mBSF/imkdi9OZU7l39AoeC4WS74D7LXzF2hVNmJ\n-----END PRIVATE KEY-----\n",
+    "fingerprint": "513143d4:13dbee7d:24e91e74:c9af130e",
+    "createdAt": "2026-12-08T05:32:27.509Z"
+  }
+]

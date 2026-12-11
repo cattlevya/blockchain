@@ -1,0 +1,181 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-12-08T05:32:42.509Z",
+    "eventType": "GENESIS",
+    "evidenceCode": "SYSTEM",
+    "payload": {
+      "summary": "Inisialisasi Buku Besar BuktiRantai & Registrasi Kunci ECDSA P-256",
+      "location": "Node Pusat Forensik Digital",
+      "notes": "4 Otoritas terotorisasi (PY-01, AF-02, JP-03, AU-04), PoW difficulty=4"
+    },
+    "signerId": "PY-01",
+    "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "signature": "304502206a4a60357ca97c3ee89a3182731e9a2868e81533ecb91dcb197177496581a043022100f8c55c0616fe15df869e16c326751c6f9b6cccea82d774ee84a260c1c6bcc91d",
+    "difficulty": 4,
+    "nonce": 95141,
+    "miningDurationMs": 910.38,
+    "hash": "000052fb89ae70a6af3655e334d4c668a6d6055cf5e934e6c107f850647f638a"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-12-08T05:34:12.509Z",
+    "eventType": "ACQUIRE",
+    "evidenceCode": "BB-2026-001",
+    "payload": {
+      "summary": "Akuisisi barang bukti rekaman_cctv_gerbang_a_meta.json",
+      "caseNumber": "LP/B/041/II/2026/Dittipidsiber",
+      "fileName": "rekaman_cctv_gerbang_a_meta.json",
+      "fileSha256": "f88e4fda1b21d3fe0153cc5250146d6ef576873fdc2ec29b8b094b4ef01e8eaf",
+      "fileSize": 244,
+      "toAuthority": "PY-01",
+      "location": "Ruang Server Gerbang A, Lantai 1",
+      "notes": "Diekspor read-only melalui hardware write-blocker WB-USB3-99412."
+    },
+    "signerId": "PY-01",
+    "previousHash": "000052fb89ae70a6af3655e334d4c668a6d6055cf5e934e6c107f850647f638a",
+    "signature": "3045022100b0d2596fdcc9deb513f6cb9a89f87ce64eb8b18cbad4a287c30a2cb190b1d57c022016e9eef9c774444b2c8a86360debebbf4134ee2494abd6052e37ea754b0396c3",
+    "difficulty": 4,
+    "nonce": 34104,
+    "miningDurationMs": 378.42,
+    "hash": "00004ddb94648ec7194d3d8e52db61c5a6cb97af5f5197920eb495995da29f3d"
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-12-08T05:35:42.509Z",
+    "eventType": "TRANSFER",
+    "evidenceCode": "BB-2026-001",
+    "payload": {
+      "summary": "Serah-terima hak simpan BB-2026-001 dari PY-01 ke AF-02",
+      "caseNumber": "LP/B/041/II/2026/Dittipidsiber",
+      "fileName": "rekaman_cctv_gerbang_a_meta.json",
+      "fileSha256": "f88e4fda1b21d3fe0153cc5250146d6ef576873fdc2ec29b8b094b4ef01e8eaf",
+      "fromAuthority": "PY-01",
+      "toAuthority": "AF-02",
+      "location": "Brankas Node AF-02",
+      "notes": "Verifikasi hash SHA-256 lulus saat serah-terima antar otoritas."
+    },
+    "signerId": "PY-01",
+    "previousHash": "00004ddb94648ec7194d3d8e52db61c5a6cb97af5f5197920eb495995da29f3d",
+    "signature": "30450220306b44168b734932495cfe9fc4a6070698781e96f6a23339a51de318df57211a022100808c570c18b0f75052ee524cda3746f140a0d0a1f488b0cd7860734128a3af62",
+    "difficulty": 4,
+    "nonce": 22624,
+    "miningDurationMs": 219.07,
+    "hash": "0000feb8bb520bb2d09f34e4e7e2d3ba10498d287bee3d04ce60175d0c78cde2"
+  },
+  {
+    "index": 3,
+    "timestamp": "2026-12-08T05:37:12.509Z",
+    "eventType": "ACQUIRE",
+    "evidenceCode": "BB-2026-002",
+    "payload": {
+      "summary": "Akuisisi barang bukti access_log_server_auth.log",
+      "caseNumber": "LP/B/041/II/2026/Dittipidsiber",
+      "fileName": "access_log_server_auth.log",
+      "fileSha256": "5f08ab943e95a367c25de8b263558dd94bb2b8b66944c672cfeb2c63049474b3",
+      "fileSize": 405,
+      "toAuthority": "PY-01",
+      "location": "Rak Rack-04 Cluster Auth DMZ",
+      "notes": "Salinan log /var/log/auth.log diambil pada kondisi immutable bit aktif."
+    },
+    "signerId": "PY-01",
+    "previousHash": "0000feb8bb520bb2d09f34e4e7e2d3ba10498d287bee3d04ce60175d0c78cde2",
+    "signature": "30450221008e1e2aa8eb4815bd067b8e0ccb58532c2e4cf883e8eece8ac5c28d26ed822a1502205ebfd056842ec63e8b6726f63d68e1cf57125dd9f0c43a71f2f5d2ba9d00f841",
+    "difficulty": 4,
+    "nonce": 35834,
+    "miningDurationMs": 329.52,
+    "hash": "000056db49b2f72c243da1b3109c1bb8d342622a5b3b6cdf9bca9b666390ce2c"
+  },
+  {
+    "index": 4,
+    "timestamp": "2026-12-08T05:38:42.509Z",
+    "eventType": "ACQUIRE",
+    "evidenceCode": "BB-2026-003",
+    "payload": {
+      "summary": "Akuisisi barang bukti email_header_phishing_trace.eml",
+      "caseNumber": "LP/B/042/II/2026/Dittipidsiber",
+      "fileName": "email_header_phishing_trace.eml",
+      "fileSha256": "b54cab3e10415b94917f2ff0a0cd843227e21e254729a43d09b08483e726d42f",
+      "fileSize": 366,
+      "toAuthority": "PY-01",
+      "location": "Gateway Email Korporat Karantina #7",
+      "notes": "Diekspor utuh dalam format RFC-5322 beserta header Authentication-Results."
+    },
+    "signerId": "PY-01",
+    "previousHash": "000056db49b2f72c243da1b3109c1bb8d342622a5b3b6cdf9bca9b666390ce2c",
+    "signature": "304602210090c4c820e5b52cda0bb8622692a8fa65a960b88e67c3515865bb90e883f3fa43022100b5956a4e060669e8b6fb702d39373ab19975737e20d17c46500f9b0ce284943d",
+    "difficulty": 4,
+    "nonce": 113087,
+    "miningDurationMs": 1398.73,
+    "hash": "00004603bebd66d96a2e60e2cdbdfec4101a1e35ae2f0efe18a6dd92f14e65c2"
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-12-08T05:40:12.509Z",
+    "eventType": "TRANSFER",
+    "evidenceCode": "BB-2026-003",
+    "payload": {
+      "summary": "Serah-terima hak simpan BB-2026-003 dari PY-01 ke JP-03",
+      "caseNumber": "LP/B/042/II/2026/Dittipidsiber",
+      "fileName": "email_header_phishing_trace.eml",
+      "fileSha256": "b54cab3e10415b94917f2ff0a0cd843227e21e254729a43d09b08483e726d42f",
+      "fromAuthority": "PY-01",
+      "toAuthority": "JP-03",
+      "location": "Brankas Node JP-03",
+      "notes": "Verifikasi hash SHA-256 lulus saat serah-terima antar otoritas."
+    },
+    "signerId": "PY-01",
+    "previousHash": "00004603bebd66d96a2e60e2cdbdfec4101a1e35ae2f0efe18a6dd92f14e65c2",
+    "signature": "3046022100d9645478c9ba1c14c4baeab411d6ee489eb52f6b2960e88673e980060f448bf7022100e1008e0d0cfec5a8d9ad2330a0bc0643c17b52114ec3653ae7bc9c10d4668533",
+    "difficulty": 4,
+    "nonce": 322057,
+    "miningDurationMs": 4486.91,
+    "hash": "0000514f281b54c5aa7bd1de57d6c2c74778c557dcf79cdfe29658d5b24bad88"
+  },
+  {
+    "index": 6,
+    "timestamp": "2026-12-11T15:07:20.662Z",
+    "eventType": "ACQUIRE",
+    "evidenceCode": "BB-2026-004",
+    "payload": {
+      "summary": "Akuisisi barang bukti bb-2026-004_ekstraksi_log_firewall.csv",
+      "caseNumber": "LP/B/045/II/2026/Dittipidsiber",
+      "fileName": "bb-2026-004_ekstraksi_log_firewall.csv",
+      "fileSha256": "be5efd0ceb018b748cbe0f4440f010efce24f636d94d601da3ea5d92cf4107fa",
+      "fileSize": 250,
+      "toAuthority": "PY-01",
+      "location": "Router Gateway DMZ, Ruang Server Lantai 2",
+      "notes": "Diekspor read-only menggunakan hardware write-blocker sebelum penyegelan PoW."
+    },
+    "signerId": "PY-01",
+    "previousHash": "0000514f281b54c5aa7bd1de57d6c2c74778c557dcf79cdfe29658d5b24bad88",
+    "signature": "3046022100e0a31fe064ef24741cb63379c644a3b240179eece3393ece9cbe6c24d13b850e022100aeb3f09d068c734dfd3d703e41d9848b8ac6150b750b00a9d1dccf0a62143b8e",
+    "difficulty": 4,
+    "nonce": 41753,
+    "miningDurationMs": 890.39,
+    "hash": "0000214afb99fdc120dde1eb4bac5671a4f6570f775fa566cf81a0c1d8b973d0"
+  },
+  {
+    "index": 7,
+    "timestamp": "2026-12-11T15:08:55.961Z",
+    "eventType": "ACQUIRE",
+    "evidenceCode": "BB-2026-005",
+    "payload": {
+      "summary": "Akuisisi barang bukti bb-2026-005_ekstraksi_log_firewall.csv",
+      "caseNumber": "LP/B/045/II/2026/Dittipidsiber",
+      "fileName": "bb-2026-005_ekstraksi_log_firewall.csv",
+      "fileSha256": "be5efd0ceb018b748cbe0f4440f010efce24f636d94d601da3ea5d92cf4107fa",
+      "fileSize": 250,
+      "toAuthority": "PY-01",
+      "location": "Router Gateway DMZ, Ruang Server Lantai 2",
+      "notes": "Diekspor read-only menggunakan hardware write-blocker sebelum penyegelan PoW."
+    },
+    "signerId": "PY-01",
+    "previousHash": "0000214afb99fdc120dde1eb4bac5671a4f6570f775fa566cf81a0c1d8b973d0",
+    "signature": "3044022013027bd3a6389b6a69d5592ef8643657f09eb4532605839839fe6f8337a1946302205bc766947594f7bbefbfc289aa87a3b6f48a4cc2b1dd17fad9ab790b2a3fb02e",
+    "difficulty": 4,
+    "nonce": 8337,
+    "miningDurationMs": 199.79,
+    "hash": "000049cba23860dd490b65c9a2af462c7376a33d88d81c16d5455ce3b0fd1932"
+  }
+]

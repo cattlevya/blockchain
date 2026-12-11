@@ -1,0 +1,335 @@
+[
+  {
+    "id": "LOG-0037",
+    "timestamp": "2026-12-11T15:09:36.294Z",
+    "severity": "SUCCESS",
+    "action": "LEDGER_SNAPSHOT_RESTORED",
+    "actorId": "AU-04",
+    "target": "BLOCKCHAIN",
+    "detail": "Buku besar dipulihkan ke kondisi sah terakhir dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0036",
+    "timestamp": "2026-12-11T15:09:36.130Z",
+    "severity": "WARNING",
+    "action": "ATTACKER_REMINE_TESTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3..#7",
+    "detail": "Penyerang menghitung ulang Proof of Work tanpa kunci privat. Hash & PoW lolos, namun verifikasi ECDSA P-256 tetap MENGGAGALKAN blok."
+  },
+  {
+    "id": "LOG-0035",
+    "timestamp": "2026-12-11T15:09:27.375Z",
+    "severity": "CRITICAL",
+    "action": "ONCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3",
+    "detail": "Payload Blok #3 diubah langsung di buku besar; memicu kegagalan hash, ECDSA, dan efek domino."
+  },
+  {
+    "id": "LOG-0034",
+    "timestamp": "2026-12-11T15:09:20.866Z",
+    "severity": "SUCCESS",
+    "action": "OFFCHAIN_FILE_RESTORED",
+    "actorId": "PY-01",
+    "target": "BB-2026-002",
+    "detail": "Berkas access_log_server_auth.log dipulihkan dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0033",
+    "timestamp": "2026-12-11T15:09:16.306Z",
+    "severity": "CRITICAL",
+    "action": "OFFCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "BB-2026-002",
+    "detail": "Manipulasi 1 byte: IP=192.168.10.44 diubah menjadi IP=192.168.10.45."
+  },
+  {
+    "id": "LOG-0032",
+    "timestamp": "2026-12-11T15:08:56.170Z",
+    "severity": "SUCCESS",
+    "action": "EVIDENCE_ACQUIRED",
+    "actorId": "PY-01",
+    "target": "BB-2026-005",
+    "detail": "Akuisisi bb-2026-005_ekstraksi_log_firewall.csv (be5efd0ceb01...) disegel pada Blok #7 (nonce 8337, 199.79 ms)."
+  },
+  {
+    "id": "LOG-0031",
+    "timestamp": "2026-12-11T15:07:57.303Z",
+    "severity": "SUCCESS",
+    "action": "LEDGER_SNAPSHOT_RESTORED",
+    "actorId": "AU-04",
+    "target": "BLOCKCHAIN",
+    "detail": "Buku besar dipulihkan ke kondisi sah terakhir dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0030",
+    "timestamp": "2026-12-11T15:07:56.834Z",
+    "severity": "WARNING",
+    "action": "ATTACKER_REMINE_TESTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3..#6",
+    "detail": "Penyerang menghitung ulang Proof of Work tanpa kunci privat. Hash & PoW lolos, namun verifikasi ECDSA P-256 tetap MENGGAGALKAN blok."
+  },
+  {
+    "id": "LOG-0029",
+    "timestamp": "2026-12-11T15:07:50.437Z",
+    "severity": "CRITICAL",
+    "action": "ONCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3",
+    "detail": "Payload Blok #3 diubah langsung di buku besar; memicu kegagalan hash, ECDSA, dan efek domino."
+  },
+  {
+    "id": "LOG-0028",
+    "timestamp": "2026-12-11T15:07:43.709Z",
+    "severity": "SUCCESS",
+    "action": "OFFCHAIN_FILE_RESTORED",
+    "actorId": "PY-01",
+    "target": "BB-2026-002",
+    "detail": "Berkas access_log_server_auth.log dipulihkan dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0027",
+    "timestamp": "2026-12-11T15:07:39.118Z",
+    "severity": "CRITICAL",
+    "action": "OFFCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "BB-2026-002",
+    "detail": "Manipulasi 1 byte: IP=192.168.10.44 diubah menjadi IP=192.168.10.45."
+  },
+  {
+    "id": "LOG-0026",
+    "timestamp": "2026-12-11T15:07:21.580Z",
+    "severity": "SUCCESS",
+    "action": "EVIDENCE_ACQUIRED",
+    "actorId": "PY-01",
+    "target": "BB-2026-004",
+    "detail": "Akuisisi bb-2026-004_ekstraksi_log_firewall.csv (be5efd0ceb01...) disegel pada Blok #6 (nonce 41753, 890.39 ms)."
+  },
+  {
+    "id": "LOG-0025",
+    "timestamp": "2026-12-11T14:05:29.318Z",
+    "severity": "SUCCESS",
+    "action": "OFFCHAIN_FILE_RESTORED",
+    "actorId": "PY-01",
+    "target": "BB-2026-002",
+    "detail": "Berkas access_log_server_auth.log dipulihkan dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0024",
+    "timestamp": "2026-12-11T14:01:49.742Z",
+    "severity": "CRITICAL",
+    "action": "OFFCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "BB-2026-002",
+    "detail": "Manipulasi 1 byte: IP=192.168.10.44 diubah menjadi IP=192.168.10.45."
+  },
+  {
+    "id": "LOG-0023",
+    "timestamp": "2026-12-11T01:58:39.270Z",
+    "severity": "SUCCESS",
+    "action": "LEDGER_SNAPSHOT_RESTORED",
+    "actorId": "AU-04",
+    "target": "BLOCKCHAIN",
+    "detail": "Buku besar dipulihkan ke kondisi sah terakhir dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0022",
+    "timestamp": "2026-12-11T01:58:21.814Z",
+    "severity": "WARNING",
+    "action": "ATTACKER_REMINE_TESTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3..#5",
+    "detail": "Penyerang menghitung ulang Proof of Work tanpa kunci privat. Hash & PoW lolos, namun verifikasi ECDSA P-256 tetap MENGGAGALKAN blok."
+  },
+  {
+    "id": "LOG-0021",
+    "timestamp": "2026-12-11T01:57:50.247Z",
+    "severity": "CRITICAL",
+    "action": "ONCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3",
+    "detail": "Payload Blok #3 diubah langsung di buku besar; memicu kegagalan hash, ECDSA, dan efek domino."
+  },
+  {
+    "id": "LOG-0020",
+    "timestamp": "2026-12-11T01:57:49.857Z",
+    "severity": "SUCCESS",
+    "action": "OFFCHAIN_FILE_RESTORED",
+    "actorId": "PY-01",
+    "target": "BB-2026-002",
+    "detail": "Berkas access_log_server_auth.log dipulihkan dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0019",
+    "timestamp": "2026-12-11T01:57:28.797Z",
+    "severity": "CRITICAL",
+    "action": "OFFCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "BB-2026-002",
+    "detail": "Manipulasi 1 byte: IP=192.168.10.44 diubah menjadi IP=192.168.10.45."
+  },
+  {
+    "id": "LOG-0018",
+    "timestamp": "2026-12-11T01:54:59.460Z",
+    "severity": "SUCCESS",
+    "action": "LEDGER_SNAPSHOT_RESTORED",
+    "actorId": "AU-04",
+    "target": "BLOCKCHAIN",
+    "detail": "Buku besar dipulihkan ke kondisi sah terakhir dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0017",
+    "timestamp": "2026-12-11T01:54:59.452Z",
+    "severity": "WARNING",
+    "action": "ATTACKER_REMINE_TESTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3..#5",
+    "detail": "Penyerang menghitung ulang Proof of Work tanpa kunci privat. Hash & PoW lolos, namun verifikasi ECDSA P-256 tetap MENGGAGALKAN blok."
+  },
+  {
+    "id": "LOG-0016",
+    "timestamp": "2026-12-11T01:54:55.753Z",
+    "severity": "CRITICAL",
+    "action": "ONCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3",
+    "detail": "Payload Blok #3 diubah langsung di buku besar; memicu kegagalan hash, ECDSA, dan efek domino."
+  },
+  {
+    "id": "LOG-0015",
+    "timestamp": "2026-12-11T01:54:55.717Z",
+    "severity": "SUCCESS",
+    "action": "OFFCHAIN_FILE_RESTORED",
+    "actorId": "PY-01",
+    "target": "BB-2026-002",
+    "detail": "Berkas access_log_server_auth.log dipulihkan dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0014",
+    "timestamp": "2026-12-11T01:54:55.686Z",
+    "severity": "CRITICAL",
+    "action": "OFFCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "BB-2026-002",
+    "detail": "Manipulasi 1 byte: IP=192.168.10.44 diubah menjadi IP=192.168.10.45."
+  },
+  {
+    "id": "LOG-0013",
+    "timestamp": "2026-12-11T01:35:56.827Z",
+    "severity": "SUCCESS",
+    "action": "LEDGER_SNAPSHOT_RESTORED",
+    "actorId": "AU-04",
+    "target": "BLOCKCHAIN",
+    "detail": "Buku besar dipulihkan ke kondisi sah terakhir dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0012",
+    "timestamp": "2026-12-11T01:35:40.129Z",
+    "severity": "WARNING",
+    "action": "ATTACKER_REMINE_TESTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3..#5",
+    "detail": "Penyerang menghitung ulang Proof of Work tanpa kunci privat. Hash & PoW lolos, namun verifikasi ECDSA P-256 tetap MENGGAGALKAN blok."
+  },
+  {
+    "id": "LOG-0011",
+    "timestamp": "2026-12-11T01:35:35.802Z",
+    "severity": "CRITICAL",
+    "action": "ONCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3",
+    "detail": "Payload Blok #3 diubah langsung di buku besar; memicu kegagalan hash, ECDSA, dan efek domino."
+  },
+  {
+    "id": "LOG-0010",
+    "timestamp": "2026-12-11T01:35:35.307Z",
+    "severity": "SUCCESS",
+    "action": "OFFCHAIN_FILE_RESTORED",
+    "actorId": "PY-01",
+    "target": "BB-2026-002",
+    "detail": "Berkas access_log_server_auth.log dipulihkan dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0009",
+    "timestamp": "2026-12-11T01:35:34.983Z",
+    "severity": "CRITICAL",
+    "action": "OFFCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "BB-2026-002",
+    "detail": "Manipulasi 1 byte: IP=192.168.10.44 diubah menjadi IP=192.168.10.45."
+  },
+  {
+    "id": "LOG-0008",
+    "timestamp": "2026-12-11T01:29:03.532Z",
+    "severity": "SUCCESS",
+    "action": "LEDGER_SNAPSHOT_RESTORED",
+    "actorId": "AU-04",
+    "target": "BLOCKCHAIN",
+    "detail": "Buku besar dipulihkan ke kondisi sah terakhir dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0007",
+    "timestamp": "2026-12-11T01:28:50.553Z",
+    "severity": "WARNING",
+    "action": "ATTACKER_REMINE_TESTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3..#5",
+    "detail": "Penyerang menghitung ulang Proof of Work tanpa kunci privat. Hash & PoW lolos, namun verifikasi ECDSA P-256 tetap MENGGAGALKAN blok."
+  },
+  {
+    "id": "LOG-0006",
+    "timestamp": "2026-12-11T01:28:46.680Z",
+    "severity": "CRITICAL",
+    "action": "ONCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "Blok #3",
+    "detail": "Payload Blok #3 diubah langsung di buku besar; memicu kegagalan hash, ECDSA, dan efek domino."
+  },
+  {
+    "id": "LOG-0005",
+    "timestamp": "2026-12-11T01:28:22.291Z",
+    "severity": "SUCCESS",
+    "action": "OFFCHAIN_FILE_RESTORED",
+    "actorId": "PY-01",
+    "target": "BB-2026-002",
+    "detail": "Berkas access_log_server_auth.log dipulihkan dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0004",
+    "timestamp": "2026-12-11T01:28:20.794Z",
+    "severity": "CRITICAL",
+    "action": "OFFCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "BB-2026-002",
+    "detail": "Manipulasi 1 byte: IP=192.168.10.44 diubah menjadi IP=192.168.10.45."
+  },
+  {
+    "id": "LOG-0003",
+    "timestamp": "2026-12-08T06:12:52.281Z",
+    "severity": "SUCCESS",
+    "action": "OFFCHAIN_FILE_RESTORED",
+    "actorId": "PY-01",
+    "target": "BB-2026-002",
+    "detail": "Berkas access_log_server_auth.log dipulihkan dari snapshot terverifikasi."
+  },
+  {
+    "id": "LOG-0002",
+    "timestamp": "2026-12-08T06:12:39.471Z",
+    "severity": "CRITICAL",
+    "action": "OFFCHAIN_TAMPER_DETECTED",
+    "actorId": "SIMULASI",
+    "target": "BB-2026-002",
+    "detail": "Manipulasi 1 byte: IP=192.168.10.44 diubah menjadi IP=192.168.10.45."
+  },
+  {
+    "id": "LOG-0001",
+    "timestamp": "2026-12-08T05:41:52.509Z",
+    "severity": "SUCCESS",
+    "action": "SYSTEM_SEEDED",
+    "actorId": "PY-01",
+    "target": "SYSTEM",
+    "detail": "Buku besar diinisialisasi dengan 6 blok PoW (difficulty 4) dan 3 barang bukti."
+  }
+]

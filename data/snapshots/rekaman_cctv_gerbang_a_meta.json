@@ -1,0 +1,9 @@
+{
+  "evidenceCode": "BB-2026-001",
+  "device": "NVR-HIK-04A Gerbang Timur",
+  "codec": "H.265/HEVC",
+  "captureWindowWIB": "2026-02-14 01:12:00 - 01:44:30",
+  "frameCount": 58500,
+  "writeBlockerSerial": "WB-USB3-99412",
+  "operator": "PY-01"
+}

@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='dark'] {
+  --bg-canvas: #18191b;
+  --bg-surface: #232528;
+  --bg-elevated: #2d3035;
+  --border: #35383e;
+  --text-primary: #f4f5f7;
+  --text-secondary: #a5aab3;
+  --accent-cobalt: #3b57e8;
+  --accent-cobalt-hover: #2f49d6;
+  --text-accent: #8ba1ff;
+  --accent-lime: #ccf352;
+  --accent-lime-ink: #141517;
+  --accent-lime-text: #ccf352;
+  --danger-text: #ff6b6b;
+  --danger-bg: #2e1719;
+  --danger-solid: #b91c1c;
+  --control-border: #737985;
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --bg-canvas: #f1f3f6;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f6f7fa;
+  --border: #d8dde6;
+  --text-primary: #16181d;
+  --text-secondary: #525866;
+  --accent-cobalt: #324edb;
+  --accent-cobalt-hover: #2841c2;
+  --text-accent: #2640c7;
+  --accent-lime: #d6f558;
+  --accent-lime-ink: #16181d;
+  --accent-lime-text: #3d6b08;
+  --danger-text: #b91c1c;
+  --danger-bg: #fdecec;
+  --danger-solid: #b91c1c;
+  --control-border: #7a8291;
+  color-scheme: light;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  a[href],
+  button:not(:disabled),
+  select:not(:disabled),
+  summary,
+  label[for] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  textarea:disabled {
+    cursor: not-allowed;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent-cobalt);
+    outline-offset: 2px;
+  }
+
+  input,
+  textarea,
+  select {
+    background-color: var(--bg-elevated);
+    color: var(--text-primary);
+    border: 1px solid var(--control-border);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.bento-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.bento-subcard {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

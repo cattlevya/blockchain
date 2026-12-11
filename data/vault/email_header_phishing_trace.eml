@@ -1,0 +1,5 @@
+Return-Path: <alert@verifikasi-portal-keamanan.invalid>
+Received: from mail-relay-07.example.net (198.51.100.77) by mx.internal.local
+DKIM-Signature: v=1; a=rsa-sha256; d=verifikasi-portal-keamanan.invalid; s=sel1;
+Authentication-Results: mx.internal.local; spf=fail smtp.mailfrom=verifikasi-portal-keamanan.invalid
+Subject: Mendesak: Verifikasi Kredensial Akses VPN
